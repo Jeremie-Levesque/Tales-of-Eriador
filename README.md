@@ -24,6 +24,7 @@ Each session has four recaps. Start with **Previously On** for a quick refresher
 | 03 | 2026-10-27 | [Read](Summaries/Previously_On/Session_03_Previously_On.md) | [Read](Summaries/Scene_Recaps/Session_03_Scene_Recap.md) | [Read](Summaries/Character_Spotlights/Session_03_Character_Spotlights.md) | [Read](Summaries/Campaign_Ledger/Session_03_Campaign_Ledger.md) | [Read](Recordings/Session%2003/Session_03_Readable.md) |
 | 04 | 2026-11-18 | [Read](Summaries/Previously_On/Session_04_Previously_On.md) | [Read](Summaries/Scene_Recaps/Session_04_Scene_Recap.md) | [Read](Summaries/Character_Spotlights/Session_04_Character_Spotlights.md) | [Read](Summaries/Campaign_Ledger/Session_04_Campaign_Ledger.md) | [Read](Recordings/Session%2004/Session_04_Readable.md) |
 | 05 | 2026-11-24 | [Read](Summaries/Previously_On/Session_05_Previously_On.md) | [Read](Summaries/Scene_Recaps/Session_05_Scene_Recap.md) | [Read](Summaries/Character_Spotlights/Session_05_Character_Spotlights.md) | [Read](Summaries/Campaign_Ledger/Session_05_Campaign_Ledger.md) | [Read](Recordings/Session%2005/Session_05_Readable.md) |
+| 06 | 2026-12-14 | [Read](Summaries/Previously_On/Session_06_Previously_On.md) | [Read](Summaries/Scene_Recaps/Session_06_Scene_Recap.md) | [Read](Summaries/Character_Spotlights/Session_06_Character_Spotlights.md) | [Read](Summaries/Campaign_Ledger/Session_06_Campaign_Ledger.md) | [Read](Recordings/Session%2006/Session_06_Readable.md) |
 
 **What each recap is:**
 - **Previously On:** a short recap to read aloud at the start of the next session.
